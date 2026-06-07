@@ -1,0 +1,10 @@
+Read AGENTS.md first and follow it strictly.
+
+This is an internal admin tool. Function over form.
+Destructive actions always require confirmation.
+Every admin action must be logged.
+
+Never expose SUPABASE_SERVICE_ROLE_KEY or PAYSTACK_SECRET_KEY to the browser.
+Service role key is server-only (API routes, server components).
+
+Build one feature at a time. Never multiple features in one prompt.
